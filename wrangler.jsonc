@@ -3,5 +3,5 @@
  "main":"src/index.js",
  "compatibility_date":"2026-12-12",
  "assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/api/*","/host","/host/"]},
- "d1_databases":[{"binding":"DB","database_name":"zenflower-after-dark-test","database_id":"REPLACE_WITH_YOUR_D1_ID"}]
+ "d1_databases":[{"binding":"DB","database_name":"zenflower-after-dark-test","database_id":"345a6981-ad58-4752-a722-ebbd4f9dee1e"}]
 }
